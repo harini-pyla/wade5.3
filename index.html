@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Calculator</title>
+</head>
+<body>
+
+<h2>JavaScript Calculator</h2>
+
+<input type="number" id="a" placeholder="Enter number">
+
+<select id="op">
+    <option>+</option>
+    <option>-</option>
+    <option>*</option>
+    <option>/</option>
+</select>
+
+<input type="number" id="b" placeholder="Enter number">
+
+<button onclick="calc()">Calculate</button>
+
+<p id="res"></p>
+
+<script>
+function calc() {
+    let x = Number(document.getElementById("a").value);
+    let y = Number(document.getElementById("b").value);
+    let op = document.getElementById("op").value;
+    let r;
+
+    if (op == "+") r = x + y;
+    if (op == "-") r = x - y;
+    if (op == "*") r = x * y;
+    if (op == "/") r = x / y;
+
+    document.getElementById("res").innerText = "Result: " + r;
+}
+</script>
+
+</body>
+</html>
